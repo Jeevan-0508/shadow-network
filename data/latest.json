@@ -1,6 +1,6 @@
 {
-  "day": 69,
-  "generatedAt": "2026-11-29T12:09:57.113Z",
+  "day": 70,
+  "generatedAt": "2026-11-30T13:57:11.762Z",
   "seed": "shadow-network-genesis",
   "carriers": [
     {
@@ -8,7 +8,7 @@
       "name": "Granite Cargo BV",
       "scac": "FXYV",
       "status": "active",
-      "legitimacyScore": 82.05,
+      "legitimacyScore": 81.82,
       "driftRate": 0.13,
       "laneIds": [
         "LN-001",
@@ -22,7 +22,7 @@
       "name": "Harbor Transport Spedition",
       "scac": "RWRD",
       "status": "active",
-      "legitimacyScore": 77.36,
+      "legitimacyScore": 77.59,
       "driftRate": -0.05,
       "laneIds": [
         "LN-001"
@@ -34,7 +34,7 @@
       "name": "Union Lines SA",
       "scac": "ULCM",
       "status": "active",
-      "legitimacyScore": 100,
+      "legitimacyScore": 99.63,
       "driftRate": 0.22,
       "laneIds": [
         "LN-015",
@@ -48,7 +48,7 @@
       "name": "Summit Trucking Co",
       "scac": "CSJB",
       "status": "active",
-      "legitimacyScore": 84,
+      "legitimacyScore": 83.92,
       "driftRate": 0.04,
       "laneIds": [
         "LN-024",
@@ -61,7 +61,7 @@
       "name": "Cobalt Express Ltd",
       "scac": "RXRM",
       "status": "active",
-      "legitimacyScore": 66.5,
+      "legitimacyScore": 66.76,
       "driftRate": -0.03,
       "laneIds": [
         "LN-016",
@@ -75,7 +75,7 @@
       "name": "Meridian Cargo Co",
       "scac": "UFZH",
       "status": "active",
-      "legitimacyScore": 71.8,
+      "legitimacyScore": 71.74,
       "driftRate": -0.04,
       "laneIds": [
         "LN-014"
@@ -87,7 +87,7 @@
       "name": "Northern Lines SA",
       "scac": "KAOT",
       "status": "active",
-      "legitimacyScore": 99.81,
+      "legitimacyScore": 100,
       "driftRate": 0.23,
       "laneIds": [
         "LN-010",
@@ -114,7 +114,7 @@
       "name": "Ridgeline Cargo SA",
       "scac": "THDR",
       "status": "active",
-      "legitimacyScore": 71.35,
+      "legitimacyScore": 70.8,
       "driftRate": -0.04,
       "laneIds": [
         "LN-009",
@@ -127,7 +127,7 @@
       "name": "Meridian Express Inc",
       "scac": "EQVH",
       "status": "active",
-      "legitimacyScore": 74.89,
+      "legitimacyScore": 74.94,
       "driftRate": 0.03,
       "laneIds": [
         "LN-021",
@@ -141,7 +141,7 @@
       "name": "Anchor Express Co",
       "scac": "GELX",
       "status": "active",
-      "legitimacyScore": 95.88,
+      "legitimacyScore": 95.62,
       "driftRate": 0.06,
       "laneIds": [
         "LN-017",
@@ -154,7 +154,7 @@
       "name": "Falcon Freight Co",
       "scac": "ZAVR",
       "status": "active",
-      "legitimacyScore": 89.41,
+      "legitimacyScore": 89.83,
       "driftRate": 0.24,
       "laneIds": [
         "LN-024",
@@ -167,7 +167,7 @@
       "name": "Redwood Lines Spedition",
       "scac": "LUGS",
       "status": "active",
-      "legitimacyScore": 85.35,
+      "legitimacyScore": 84.72,
       "driftRate": -0.13,
       "laneIds": [
         "LN-008",
@@ -181,7 +181,7 @@
       "name": "Continental Trucking Spedition",
       "scac": "QITK",
       "status": "active",
-      "legitimacyScore": 91.75,
+      "legitimacyScore": 92.13,
       "driftRate": 0.1,
       "laneIds": [
         "LN-007",
@@ -195,7 +195,7 @@
       "name": "Vanguard Trucking Inc",
       "scac": "KVVR",
       "status": "active",
-      "legitimacyScore": 84.49,
+      "legitimacyScore": 85.04,
       "driftRate": -0.03,
       "laneIds": [
         "LN-024",
@@ -208,7 +208,7 @@
       "name": "Crown Transport BV",
       "scac": "TKXU",
       "status": "active",
-      "legitimacyScore": 90.84,
+      "legitimacyScore": 90.79,
       "driftRate": -0.12,
       "laneIds": [
         "LN-002"
@@ -234,7 +234,7 @@
       "name": "Amber Trucking Co",
       "scac": "DSES",
       "status": "active",
-      "legitimacyScore": 99.45,
+      "legitimacyScore": 99.48,
       "driftRate": 0.09,
       "laneIds": [
         "LN-023",
@@ -247,7 +247,7 @@
       "name": "Coastal Lines AG",
       "scac": "OOKU",
       "status": "active",
-      "legitimacyScore": 6.18,
+      "legitimacyScore": 4.62,
       "driftRate": -0.67,
       "laneIds": [
         "LN-018",
@@ -261,7 +261,7 @@
       "name": "Highline Freight Ltd",
       "scac": "GREM",
       "status": "active",
-      "legitimacyScore": 81.78,
+      "legitimacyScore": 81.69,
       "driftRate": -0.09,
       "laneIds": [
         "LN-022"
@@ -273,7 +273,7 @@
       "name": "Falcon Transport Ltd",
       "scac": "YXJN",
       "status": "active",
-      "legitimacyScore": 98.8,
+      "legitimacyScore": 98.47,
       "driftRate": 0.04,
       "laneIds": [
         "LN-009"
@@ -285,7 +285,7 @@
       "name": "Redwood Shipping Spedition",
       "scac": "BURG",
       "status": "active",
-      "legitimacyScore": 86.18,
+      "legitimacyScore": 86.42,
       "driftRate": -0.09,
       "laneIds": [
         "LN-010",
@@ -299,7 +299,7 @@
       "name": "Meridian Lines GmbH",
       "scac": "ZAOE",
       "status": "active",
-      "legitimacyScore": 75.74,
+      "legitimacyScore": 75.38,
       "driftRate": 0.04,
       "laneIds": [
         "LN-009",
@@ -312,7 +312,7 @@
       "name": "Highline Logistics SA",
       "scac": "WCZB",
       "status": "active",
-      "legitimacyScore": 94.55,
+      "legitimacyScore": 94.37,
       "driftRate": 0,
       "laneIds": [
         "LN-010"
@@ -324,7 +324,7 @@
       "name": "Redwood Carriers GmbH",
       "scac": "AOFH",
       "status": "active",
-      "legitimacyScore": 38.71,
+      "legitimacyScore": 38.22,
       "driftRate": -0.34,
       "laneIds": [
         "LN-007"
@@ -336,7 +336,7 @@
       "name": "Falcon Logistics GmbH",
       "scac": "RERE",
       "status": "active",
-      "legitimacyScore": 85.88,
+      "legitimacyScore": 85.62,
       "driftRate": -0.02,
       "laneIds": [
         "LN-006",
@@ -350,7 +350,7 @@
       "name": "Atlantic Freight Inc",
       "scac": "TGXH",
       "status": "active",
-      "legitimacyScore": 84.8,
+      "legitimacyScore": 85.23,
       "driftRate": 0.14,
       "laneIds": [
         "LN-002"
@@ -362,7 +362,7 @@
       "name": "Hazel Transport BV",
       "scac": "OTGC",
       "status": "active",
-      "legitimacyScore": 95.59,
+      "legitimacyScore": 95.46,
       "driftRate": 0.04,
       "laneIds": [
         "LN-023",
@@ -376,7 +376,7 @@
       "name": "Continental Logistics Inc",
       "scac": "CPOR",
       "status": "active",
-      "legitimacyScore": 73.39,
+      "legitimacyScore": 73.82,
       "driftRate": -0.06,
       "laneIds": [
         "LN-024"
@@ -388,7 +388,7 @@
       "name": "Harbor Lines SA",
       "scac": "HGFN",
       "status": "active",
-      "legitimacyScore": 63.94,
+      "legitimacyScore": 63.41,
       "driftRate": -0.13,
       "laneIds": [
         "LN-013"
@@ -400,7 +400,7 @@
       "name": "Union Carriers Ltd",
       "scac": "DOZE",
       "status": "active",
-      "legitimacyScore": 79.88,
+      "legitimacyScore": 79.74,
       "driftRate": -0.1,
       "laneIds": [
         "LN-019",
@@ -413,7 +413,7 @@
       "name": "Cobalt Logistics SA",
       "scac": "EGVI",
       "status": "active",
-      "legitimacyScore": 90.34,
+      "legitimacyScore": 89.75,
       "driftRate": -0.07,
       "laneIds": [
         "LN-022",
@@ -427,7 +427,7 @@
       "name": "Pioneer Shipping AG",
       "scac": "JNFH",
       "status": "active",
-      "legitimacyScore": 95.34,
+      "legitimacyScore": 95.93,
       "driftRate": 0.19,
       "laneIds": [
         "LN-019",
@@ -455,7 +455,7 @@
       "name": "Northern Trucking Inc",
       "scac": "NPWL",
       "status": "active",
-      "legitimacyScore": 99.9,
+      "legitimacyScore": 100,
       "driftRate": 0.15,
       "laneIds": [
         "LN-018"
@@ -467,7 +467,7 @@
       "name": "Cascade Logistics BV",
       "scac": "ARUW",
       "status": "active",
-      "legitimacyScore": 90.91,
+      "legitimacyScore": 90.78,
       "driftRate": -0.1,
       "laneIds": [
         "LN-010"
@@ -479,7 +479,7 @@
       "name": "Redwood Freight Spedition",
       "scac": "IPAV",
       "status": "active",
-      "legitimacyScore": 99.56,
+      "legitimacyScore": 99.48,
       "driftRate": 0.11,
       "laneIds": [
         "LN-016",
@@ -492,7 +492,7 @@
       "name": "Ember Shipping Ltd",
       "scac": "QXGS",
       "status": "active",
-      "legitimacyScore": 37.53,
+      "legitimacyScore": 37.58,
       "driftRate": -0.3,
       "laneIds": [
         "LN-019",
@@ -505,7 +505,7 @@
       "name": "Vanguard Trucking SA",
       "scac": "PMRX",
       "status": "active",
-      "legitimacyScore": 98.42,
+      "legitimacyScore": 97.94,
       "driftRate": 0.11,
       "laneIds": [
         "LN-003"
@@ -517,7 +517,7 @@
       "name": "Cobalt Trucking GmbH",
       "scac": "EIMN",
       "status": "active",
-      "legitimacyScore": 84.68,
+      "legitimacyScore": 84.88,
       "driftRate": 0.03,
       "laneIds": [
         "LN-023",
@@ -530,7 +530,7 @@
       "name": "Vanguard Carriers Inc",
       "scac": "SLRZ",
       "status": "active",
-      "legitimacyScore": 95.37,
+      "legitimacyScore": 95.11,
       "driftRate": -0.01,
       "laneIds": [
         "LN-006",
@@ -543,7 +543,7 @@
       "name": "Union Cargo Ltd",
       "scac": "BPXF",
       "status": "active",
-      "legitimacyScore": 85.45,
+      "legitimacyScore": 85.11,
       "driftRate": 0.17,
       "laneIds": [
         "LN-013",
@@ -556,7 +556,7 @@
       "name": "Continental Lines AG",
       "scac": "ZXQJ",
       "status": "active",
-      "legitimacyScore": 69.16,
+      "legitimacyScore": 69.15,
       "driftRate": -0.11,
       "laneIds": [
         "LN-001",
@@ -570,7 +570,7 @@
       "name": "Prairie Transport Inc",
       "scac": "HFGG",
       "status": "active",
-      "legitimacyScore": 98.31,
+      "legitimacyScore": 98,
       "driftRate": 0.17,
       "laneIds": [
         "LN-023"
@@ -582,7 +582,7 @@
       "name": "Meridian Carriers Co",
       "scac": "CYSF",
       "status": "active",
-      "legitimacyScore": 80.94,
+      "legitimacyScore": 80.73,
       "driftRate": 0.1,
       "laneIds": [
         "LN-005",
@@ -596,7 +596,7 @@
       "name": "Prairie Haulage Co",
       "scac": "ZNTX",
       "status": "active",
-      "legitimacyScore": 75.38,
+      "legitimacyScore": 75.94,
       "driftRate": -0.01,
       "laneIds": [
         "LN-017",
@@ -610,7 +610,7 @@
       "name": "Copper Haulage Spedition",
       "scac": "KCJU",
       "status": "active",
-      "legitimacyScore": 99.23,
+      "legitimacyScore": 99.6,
       "driftRate": 0.12,
       "laneIds": [
         "LN-016"
@@ -622,7 +622,7 @@
       "name": "Redwood Express Spedition",
       "scac": "CKES",
       "status": "active",
-      "legitimacyScore": 83.26,
+      "legitimacyScore": 83.27,
       "driftRate": -0.13,
       "laneIds": [
         "LN-019",
@@ -635,7 +635,7 @@
       "name": "Northern Haulage SA",
       "scac": "SJMJ",
       "status": "active",
-      "legitimacyScore": 71.13,
+      "legitimacyScore": 71.01,
       "driftRate": -0.02,
       "laneIds": [
         "LN-020"
@@ -647,7 +647,7 @@
       "name": "Union Transport Spedition",
       "scac": "HHDH",
       "status": "active",
-      "legitimacyScore": 76.97,
+      "legitimacyScore": 77.3,
       "driftRate": 0.02,
       "laneIds": [
         "LN-022",
@@ -660,7 +660,7 @@
       "name": "Highline Transport GmbH",
       "scac": "XBCE",
       "status": "active",
-      "legitimacyScore": 93.69,
+      "legitimacyScore": 93.84,
       "driftRate": 0.09,
       "laneIds": [
         "LN-008"
@@ -672,7 +672,7 @@
       "name": "Continental Shipping AG",
       "scac": "RWMY",
       "status": "active",
-      "legitimacyScore": 91.87,
+      "legitimacyScore": 91.67,
       "driftRate": 0.18,
       "laneIds": [
         "LN-011",
@@ -685,7 +685,7 @@
       "name": "Ember Cargo SA",
       "scac": "ZXJT",
       "status": "active",
-      "legitimacyScore": 88.76,
+      "legitimacyScore": 88.8,
       "driftRate": -0.11,
       "laneIds": [
         "LN-015",
@@ -711,7 +711,7 @@
       "name": "Anchor Trucking Co",
       "scac": "FTKT",
       "status": "active",
-      "legitimacyScore": 93.13,
+      "legitimacyScore": 92.7,
       "driftRate": -0.04,
       "laneIds": [
         "LN-013"
@@ -723,7 +723,7 @@
       "name": "Coastal Transport GmbH",
       "scac": "IUUC",
       "status": "active",
-      "legitimacyScore": 80.33,
+      "legitimacyScore": 79.88,
       "driftRate": -0.13,
       "laneIds": [
         "LN-004"
@@ -735,7 +735,7 @@
       "name": "Redwood Transport Ltd",
       "scac": "YMNZ",
       "status": "active",
-      "legitimacyScore": 72.29,
+      "legitimacyScore": 72.86,
       "driftRate": 0.04,
       "laneIds": [
         "LN-015"
@@ -747,7 +747,7 @@
       "name": "Meridian Express GmbH",
       "scac": "FAWX",
       "status": "active",
-      "legitimacyScore": 85.6,
+      "legitimacyScore": 85.61,
       "driftRate": 0.07,
       "laneIds": [
         "LN-023",
@@ -760,7 +760,7 @@
       "name": "Northern Freight BV",
       "scac": "URWB",
       "status": "active",
-      "legitimacyScore": 67.93,
+      "legitimacyScore": 67.76,
       "driftRate": -0.09,
       "laneIds": [
         "LN-007"
@@ -772,7 +772,7 @@
       "name": "Silver Shipping GmbH",
       "scac": "KNLU",
       "status": "active",
-      "legitimacyScore": 85.95,
+      "legitimacyScore": 85.6,
       "driftRate": -0.02,
       "laneIds": [
         "LN-017"
@@ -784,7 +784,7 @@
       "name": "Ridgeline Trucking Co",
       "scac": "HWAI",
       "status": "active",
-      "legitimacyScore": 96.29,
+      "legitimacyScore": 96.42,
       "driftRate": 0.08,
       "laneIds": [
         "LN-022"
@@ -796,7 +796,7 @@
       "name": "Crown Express Spedition",
       "scac": "UDKJ",
       "status": "active",
-      "legitimacyScore": 91.63,
+      "legitimacyScore": 91.48,
       "driftRate": 0.24,
       "laneIds": [
         "LN-003",
@@ -809,7 +809,7 @@
       "name": "Silver Trucking Ltd",
       "scac": "BUAP",
       "status": "active",
-      "legitimacyScore": 43.46,
+      "legitimacyScore": 43.27,
       "driftRate": -0.27,
       "laneIds": [
         "LN-004"
@@ -821,7 +821,7 @@
       "name": "Windward Haulage GmbH",
       "scac": "TIXY",
       "status": "active",
-      "legitimacyScore": 91.09,
+      "legitimacyScore": 91.48,
       "driftRate": 0.05,
       "laneIds": [
         "LN-009",
@@ -835,7 +835,7 @@
       "name": "Cascade Shipping Co",
       "scac": "EHOV",
       "status": "active",
-      "legitimacyScore": 73.33,
+      "legitimacyScore": 73.16,
       "driftRate": 0.1,
       "laneIds": [
         "LN-005",
@@ -849,7 +849,7 @@
       "name": "Cobalt Transport Spedition",
       "scac": "QPAN",
       "status": "active",
-      "legitimacyScore": 38.38,
+      "legitimacyScore": 37.89,
       "driftRate": -0.23,
       "laneIds": [
         "LN-011"
@@ -861,7 +861,7 @@
       "name": "Cobalt Carriers BV",
       "scac": "HVNZ",
       "status": "active",
-      "legitimacyScore": 90.15,
+      "legitimacyScore": 90.12,
       "driftRate": 0.25,
       "laneIds": [
         "LN-009"
@@ -887,7 +887,7 @@
       "name": "Granite Carriers BV",
       "scac": "IBQY",
       "status": "active",
-      "legitimacyScore": 86.64,
+      "legitimacyScore": 86.98,
       "driftRate": 0.15,
       "laneIds": [
         "LN-004"
@@ -899,7 +899,7 @@
       "name": "Union Freight Inc",
       "scac": "HVZF",
       "status": "active",
-      "legitimacyScore": 67.81,
+      "legitimacyScore": 67.98,
       "driftRate": -0.13,
       "laneIds": [
         "LN-019",
@@ -913,7 +913,7 @@
       "name": "Iron Trucking GmbH",
       "scac": "HTFB",
       "status": "active",
-      "legitimacyScore": 99.92,
+      "legitimacyScore": 99.87,
       "driftRate": 0.24,
       "laneIds": [
         "LN-009"
@@ -925,7 +925,7 @@
       "name": "Ridgeline Lines Co",
       "scac": "XPWT",
       "status": "active",
-      "legitimacyScore": 99.85,
+      "legitimacyScore": 99.77,
       "driftRate": 0.22,
       "laneIds": [
         "LN-015",
@@ -938,7 +938,7 @@
       "name": "Redwood Trucking GmbH",
       "scac": "JQNR",
       "status": "active",
-      "legitimacyScore": 99.82,
+      "legitimacyScore": 99.78,
       "driftRate": 0.12,
       "laneIds": [
         "LN-023",
@@ -952,7 +952,7 @@
       "name": "Silver Carriers Co",
       "scac": "BXSN",
       "status": "active",
-      "legitimacyScore": 77.31,
+      "legitimacyScore": 76.71,
       "driftRate": -0.03,
       "laneIds": [
         "LN-021",
@@ -965,7 +965,7 @@
       "name": "Windward Shipping Inc",
       "scac": "KKLJ",
       "status": "active",
-      "legitimacyScore": 99.44,
+      "legitimacyScore": 99.64,
       "driftRate": 0.21,
       "laneIds": [
         "LN-023"
@@ -991,7 +991,7 @@
       "name": "Falcon Trucking Co",
       "scac": "VHJN",
       "status": "active",
-      "legitimacyScore": 73.63,
+      "legitimacyScore": 73.75,
       "driftRate": -0.07,
       "laneIds": [
         "LN-019",
@@ -1004,7 +1004,7 @@
       "name": "Summit Cargo Inc",
       "scac": "IHLS",
       "status": "active",
-      "legitimacyScore": 75.92,
+      "legitimacyScore": 76.43,
       "driftRate": 0.07,
       "laneIds": [
         "LN-024",
@@ -1017,7 +1017,7 @@
       "name": "Vanguard Logistics Ltd",
       "scac": "LNDN",
       "status": "active",
-      "legitimacyScore": 75.89,
+      "legitimacyScore": 76.44,
       "driftRate": 0.04,
       "laneIds": [
         "LN-013",
@@ -1043,7 +1043,7 @@
       "name": "Iron Freight GmbH",
       "scac": "NUDC",
       "status": "active",
-      "legitimacyScore": 30.71,
+      "legitimacyScore": 30.16,
       "driftRate": -0.39,
       "laneIds": [
         "LN-021",
@@ -1057,7 +1057,7 @@
       "name": "Harbor Transport AG",
       "scac": "LEIL",
       "status": "active",
-      "legitimacyScore": 93.91,
+      "legitimacyScore": 93.48,
       "driftRate": 0.03,
       "laneIds": [
         "LN-014"
@@ -1069,7 +1069,7 @@
       "name": "Northern Logistics SA",
       "scac": "IOHB",
       "status": "active",
-      "legitimacyScore": 78.44,
+      "legitimacyScore": 78.77,
       "driftRate": -0.02,
       "laneIds": [
         "LN-002"
@@ -1081,7 +1081,7 @@
       "name": "Pioneer Express Inc",
       "scac": "XUWM",
       "status": "active",
-      "legitimacyScore": 88.72,
+      "legitimacyScore": 88.38,
       "driftRate": 0.1,
       "laneIds": [
         "LN-003",
@@ -1095,7 +1095,7 @@
       "name": "Summit Shipping AG",
       "scac": "GHEH",
       "status": "active",
-      "legitimacyScore": 75.91,
+      "legitimacyScore": 75.39,
       "driftRate": -0.07,
       "laneIds": [
         "LN-014"
@@ -1107,7 +1107,7 @@
       "name": "Vanguard Trucking AG",
       "scac": "ZEJJ",
       "status": "active",
-      "legitimacyScore": 69.76,
+      "legitimacyScore": 69.14,
       "driftRate": -0.07,
       "laneIds": [
         "LN-015"
@@ -1119,7 +1119,7 @@
       "name": "Falcon Transport Inc",
       "scac": "HTWS",
       "status": "active",
-      "legitimacyScore": 98.75,
+      "legitimacyScore": 98.66,
       "driftRate": 0.11,
       "laneIds": [
         "LN-001",
@@ -1147,7 +1147,7 @@
       "name": "Highline Logistics AG",
       "scac": "WWRF",
       "status": "active",
-      "legitimacyScore": 99.94,
+      "legitimacyScore": 100,
       "driftRate": 0.23,
       "laneIds": [
         "LN-006",
@@ -1161,7 +1161,7 @@
       "name": "Redwood Lines BV",
       "scac": "NQYU",
       "status": "active",
-      "legitimacyScore": 99.48,
+      "legitimacyScore": 99.62,
       "driftRate": 0.13,
       "laneIds": [
         "LN-001"
@@ -1173,7 +1173,7 @@
       "name": "Vanguard Trucking GmbH",
       "scac": "KSFK",
       "status": "active",
-      "legitimacyScore": 73.91,
+      "legitimacyScore": 73.61,
       "driftRate": -0.03,
       "laneIds": [
         "LN-010",
@@ -1187,7 +1187,7 @@
       "name": "Silver Shipping AG",
       "scac": "GIYE",
       "status": "active",
-      "legitimacyScore": 99,
+      "legitimacyScore": 99.23,
       "driftRate": 0.21,
       "laneIds": [
         "LN-008",
@@ -1201,7 +1201,7 @@
       "name": "Granite Transport Inc",
       "scac": "XFGQ",
       "status": "active",
-      "legitimacyScore": 86.04,
+      "legitimacyScore": 86.62,
       "driftRate": 0.01,
       "laneIds": [
         "LN-013",
@@ -1214,7 +1214,7 @@
       "name": "Hazel Logistics BV",
       "scac": "RDLR",
       "status": "active",
-      "legitimacyScore": 70.95,
+      "legitimacyScore": 70.88,
       "driftRate": -0.14,
       "laneIds": [
         "LN-001",
@@ -1228,7 +1228,7 @@
       "name": "Cobalt Logistics Ltd",
       "scac": "THKA",
       "status": "active",
-      "legitimacyScore": 82,
+      "legitimacyScore": 81.84,
       "driftRate": 0.02,
       "laneIds": [
         "LN-008"
@@ -1240,7 +1240,7 @@
       "name": "Highline Haulage SA",
       "scac": "FBBG",
       "status": "active",
-      "legitimacyScore": 69.62,
+      "legitimacyScore": 69.42,
       "driftRate": 0,
       "laneIds": [
         "LN-020"
@@ -1252,7 +1252,7 @@
       "name": "Meridian Shipping Spedition",
       "scac": "SROK",
       "status": "active",
-      "legitimacyScore": 99.69,
+      "legitimacyScore": 99.94,
       "driftRate": 0.22,
       "laneIds": [
         "LN-017",
@@ -1293,7 +1293,7 @@
       "name": "Windward Transport Ltd",
       "scac": "VXED",
       "status": "active",
-      "legitimacyScore": 80.94,
+      "legitimacyScore": 81.2,
       "driftRate": -0.11,
       "laneIds": [
         "LN-004"
@@ -1305,7 +1305,7 @@
       "name": "Summit Freight Ltd",
       "scac": "WEZU",
       "status": "active",
-      "legitimacyScore": 92.13,
+      "legitimacyScore": 91.91,
       "driftRate": 0.01,
       "laneIds": [
         "LN-002"
@@ -1317,7 +1317,7 @@
       "name": "Harbor Haulage Spedition",
       "scac": "GWVZ",
       "status": "active",
-      "legitimacyScore": 79.67,
+      "legitimacyScore": 79.19,
       "driftRate": -0.07,
       "laneIds": [
         "LN-016"
@@ -1329,7 +1329,7 @@
       "name": "Silver Lines SA",
       "scac": "QSEB",
       "status": "active",
-      "legitimacyScore": 90.55,
+      "legitimacyScore": 90.94,
       "driftRate": 0,
       "laneIds": [
         "LN-008",
@@ -1354,7 +1354,7 @@
       "name": "Northern Freight SA",
       "scac": "QPXP",
       "status": "active",
-      "legitimacyScore": 97.59,
+      "legitimacyScore": 97.32,
       "driftRate": 0.21,
       "laneIds": [
         "LN-005"
@@ -1366,7 +1366,7 @@
       "name": "Crown Express Co",
       "scac": "GXLF",
       "status": "active",
-      "legitimacyScore": 92.59,
+      "legitimacyScore": 92.99,
       "driftRate": 0.06,
       "laneIds": [
         "LN-010"
@@ -1378,7 +1378,7 @@
       "name": "Prairie Freight Co",
       "scac": "IQPU",
       "status": "active",
-      "legitimacyScore": 79.77,
+      "legitimacyScore": 79.62,
       "driftRate": 0,
       "laneIds": [
         "LN-010"
@@ -1390,7 +1390,7 @@
       "name": "Hazel Express AG",
       "scac": "YPUJ",
       "status": "active",
-      "legitimacyScore": 98.42,
+      "legitimacyScore": 98.41,
       "driftRate": 0.08,
       "laneIds": [
         "LN-024",
@@ -1404,7 +1404,7 @@
       "name": "Crown Carriers GmbH",
       "scac": "OAAS",
       "status": "active",
-      "legitimacyScore": 36.42,
+      "legitimacyScore": 36.59,
       "driftRate": -0.1,
       "laneIds": [
         "LN-018"
@@ -1416,7 +1416,7 @@
       "name": "Silver Haulage GmbH",
       "scac": "MSAP",
       "status": "active",
-      "legitimacyScore": 88.96,
+      "legitimacyScore": 89.75,
       "driftRate": 0.24,
       "laneIds": [
         "LN-018"
@@ -1428,7 +1428,7 @@
       "name": "Pioneer Express SA",
       "scac": "OGGD",
       "status": "active",
-      "legitimacyScore": 65.01,
+      "legitimacyScore": 64.38,
       "driftRate": -0.12,
       "laneIds": [
         "LN-005"
@@ -1440,7 +1440,7 @@
       "name": "Meridian Lines Ltd",
       "scac": "QQFG",
       "status": "active",
-      "legitimacyScore": 96.2,
+      "legitimacyScore": 96.38,
       "driftRate": 0.15,
       "laneIds": [
         "LN-005"
@@ -1452,7 +1452,7 @@
       "name": "Ember Transport Ltd",
       "scac": "SSNY",
       "status": "active",
-      "legitimacyScore": 83.01,
+      "legitimacyScore": 83.22,
       "driftRate": 0.06,
       "laneIds": [
         "LN-001",
@@ -1466,7 +1466,7 @@
       "name": "Windward Trucking SA",
       "scac": "MOYD",
       "status": "active",
-      "legitimacyScore": 99.32,
+      "legitimacyScore": 99.72,
       "driftRate": 0.13,
       "laneIds": [
         "LN-001"
@@ -1478,7 +1478,7 @@
       "name": "Coastal Logistics GmbH",
       "scac": "UUNX",
       "status": "active",
-      "legitimacyScore": 79.5,
+      "legitimacyScore": 79.65,
       "driftRate": 0.07,
       "laneIds": [
         "LN-011",
@@ -1492,7 +1492,7 @@
       "name": "Crown Logistics Spedition",
       "scac": "YTFQ",
       "status": "active",
-      "legitimacyScore": 35.16,
+      "legitimacyScore": 34.84,
       "driftRate": -0.41,
       "laneIds": [
         "LN-010",
@@ -1505,7 +1505,7 @@
       "name": "Windward Haulage AG",
       "scac": "OAKP",
       "status": "active",
-      "legitimacyScore": 79.98,
+      "legitimacyScore": 79.83,
       "driftRate": 0.07,
       "laneIds": [
         "LN-006"
@@ -1517,7 +1517,7 @@
       "name": "Pioneer Carriers Ltd",
       "scac": "PHYZ",
       "status": "active",
-      "legitimacyScore": 74.34,
+      "legitimacyScore": 74.35,
       "driftRate": -0.09,
       "laneIds": [
         "LN-022",
@@ -1530,7 +1530,7 @@
       "name": "Northern Trucking SA",
       "scac": "FQYJ",
       "status": "active",
-      "legitimacyScore": 84.2,
+      "legitimacyScore": 84.4,
       "driftRate": -0.01,
       "laneIds": [
         "LN-020",
@@ -1544,7 +1544,7 @@
       "name": "Vanguard Express SA",
       "scac": "PAPY",
       "status": "active",
-      "legitimacyScore": 95.48,
+      "legitimacyScore": 95.99,
       "driftRate": 0,
       "laneIds": [
         "LN-018"
@@ -1723,48 +1723,8 @@
     }
   ],
   "relationships": [],
-  "todaysIncidents": [
-    {
-      "id": "INC-69-1",
-      "day": 69,
-      "kind": "anomaly",
-      "severity": "low",
-      "carrierIds": [
-        "CAR-0098"
-      ],
-      "laneId": "LN-005",
-      "groundTruthFraud": false,
-      "causalTrace": [
-        "Carrier CAR-0098 legitimacy 100.0 is well above the corruption threshold.",
-        "A one-off operational anomaly on lane LN-005 tripped a detection rule with no corroborating signal."
-      ]
-    }
-  ],
-  "todaysVerdicts": [
-    {
-      "event": {
-        "id": "INC-69-1",
-        "day": 69,
-        "kind": "anomaly",
-        "severity": "low",
-        "carrierIds": [
-          "CAR-0098"
-        ],
-        "laneId": "LN-005",
-        "groundTruthFraud": false,
-        "causalTrace": [
-          "Carrier CAR-0098 legitimacy 100.0 is well above the corruption threshold.",
-          "A one-off operational anomaly on lane LN-005 tripped a detection rule with no corroborating signal."
-        ]
-      },
-      "verdict": {
-        "eventId": "INC-69-1",
-        "decision": "clear",
-        "confidence": 0.95,
-        "reasoning": "CAR-0098 shows an average legitimacy signal of 100.0 on a low severity flag. Recommending clear."
-      }
-    }
-  ],
+  "todaysIncidents": [],
+  "todaysVerdicts": [],
   "leaderboard": [
     {
       "day": 1,
