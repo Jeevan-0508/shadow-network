@@ -1,12 +1,12 @@
 window.SHADOW_DATA = {
-  "day": 70,
-  "generatedAt": "2026-11-30T13:57:11.762Z",
+  "day": 71,
+  "generatedAt": "2026-12-01T21:29:06.543Z",
   "seed": "shadow-network-genesis",
   "stats": {
     "totalCarriers": 120,
     "activeCarriers": 115,
     "exitedCarriers": 5,
-    "avgLegitimacy": 79,
+    "avgLegitimacy": 78.9,
     "corruptCount": 8,
     "corruptionThreshold": 35,
     "totalLanes": 24,
@@ -25,11 +25,11 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "20-29",
-      "count": 0
+      "count": 1
     },
     {
       "bucket": "30-39",
-      "count": 7
+      "count": 6
     },
     {
       "bucket": "40-49",
@@ -45,11 +45,11 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "70-79",
-      "count": 26
+      "count": 24
     },
     {
       "bucket": "80-89",
-      "count": 25
+      "count": 27
     },
     {
       "bucket": "90-100",
@@ -505,8 +505,8 @@ window.SHADOW_DATA = {
   "incidents": [],
   "verdicts": [],
   "reportText": [
-    "Day 70 of the simulation (seed \"shadow-network-genesis\"), generated 2026-11-30T13:57:11.762Z.",
-    "120 carriers (115 active, 5 exited) across 24 lanes. Average legitimacy score 79.",
+    "Day 71 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-01T21:29:06.543Z.",
+    "120 carriers (115 active, 5 exited) across 24 lanes. Average legitimacy score 78.9.",
     "8 carrier(s) have drifted below the corruption threshold (35) and are now eligible to offend.",
     "No flagged events today. Expected in the sim's early days, before enough carriers drift corrupt.",
     "Across 31 reviewed event(s) since genesis, the AI council's cumulative win rate is 96.8%.",
