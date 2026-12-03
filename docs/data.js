@@ -1,6 +1,6 @@
 window.SHADOW_DATA = {
-  "day": 71,
-  "generatedAt": "2026-12-01T21:29:06.543Z",
+  "day": 73,
+  "generatedAt": "2026-12-03T02:37:13.360Z",
   "seed": "shadow-network-genesis",
   "stats": {
     "totalCarriers": 120,
@@ -11,8 +11,8 @@ window.SHADOW_DATA = {
     "corruptionThreshold": 35,
     "totalLanes": 24,
     "totalRelationships": 0,
-    "totalReviewed": 31,
-    "cumulativeWinRatePct": 96.8
+    "totalReviewed": 33,
+    "cumulativeWinRatePct": 97
   },
   "legitimacyHistogram": [
     {
@@ -41,11 +41,11 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "60-69",
-      "count": 8
+      "count": 9
     },
     {
       "bucket": "70-79",
-      "count": 24
+      "count": 22
     },
     {
       "bucket": "80-89",
@@ -53,7 +53,7 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "90-100",
-      "count": 47
+      "count": 48
     }
   ],
   "leaderboardTrend": [
@@ -306,6 +306,26 @@ window.SHADOW_DATA = {
       "totalReviewed": 31,
       "cumulativeWins": 30,
       "winRatePct": 96.8
+    },
+    {
+      "day": 72,
+      "catches": 0,
+      "misses": 0,
+      "falsePositives": 0,
+      "correctClears": 1,
+      "totalReviewed": 32,
+      "cumulativeWins": 31,
+      "winRatePct": 96.9
+    },
+    {
+      "day": 73,
+      "catches": 0,
+      "misses": 0,
+      "falsePositives": 0,
+      "correctClears": 1,
+      "totalReviewed": 33,
+      "cumulativeWins": 32,
+      "winRatePct": 97
     }
   ],
   "lanes": [
@@ -502,14 +522,39 @@ window.SHADOW_DATA = {
       "carrierCount": 9
     }
   ],
-  "incidents": [],
-  "verdicts": [],
+  "incidents": [
+    {
+      "id": "INC-73-1",
+      "day": 73,
+      "kind": "anomaly",
+      "severity": "low",
+      "carrierIds": [
+        "CAR-0061"
+      ],
+      "laneId": "LN-022",
+      "groundTruthFraud": false,
+      "causalTrace": [
+        "Carrier CAR-0061 legitimacy 96.5 is well above the corruption threshold.",
+        "A one-off operational anomaly on lane LN-022 tripped a detection rule with no corroborating signal."
+      ],
+      "groundTruthLabel": "benign"
+    }
+  ],
+  "verdicts": [
+    {
+      "eventId": "INC-73-1",
+      "decision": "clear",
+      "confidence": 0.94,
+      "reasoning": "CAR-0061 shows an average legitimacy signal of 96.5 on a low severity flag. Recommending clear.",
+      "outcome": "correct_clear"
+    }
+  ],
   "reportText": [
-    "Day 71 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-01T21:29:06.543Z.",
+    "Day 73 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-03T02:37:13.360Z.",
     "120 carriers (115 active, 5 exited) across 24 lanes. Average legitimacy score 78.9.",
     "8 carrier(s) have drifted below the corruption threshold (35) and are now eligible to offend.",
-    "No flagged events today. Expected in the sim's early days, before enough carriers drift corrupt.",
-    "Across 31 reviewed event(s) since genesis, the AI council's cumulative win rate is 96.8%.",
+    "1 new flagged event(s) today: 0 fraud pattern(s), 1 benign anomaly/anomalies.",
+    "Across 33 reviewed event(s) since genesis, the AI council's cumulative win rate is 97%.",
     "No collusion relationships have formed between carriers yet."
   ]
 };
