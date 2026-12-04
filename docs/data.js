@@ -1,6 +1,6 @@
 window.SHADOW_DATA = {
-  "day": 73,
-  "generatedAt": "2026-12-03T02:37:13.360Z",
+  "day": 74,
+  "generatedAt": "2026-12-04T04:31:29.777Z",
   "seed": "shadow-network-genesis",
   "stats": {
     "totalCarriers": 120,
@@ -45,11 +45,11 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "70-79",
-      "count": 22
+      "count": 24
     },
     {
       "bucket": "80-89",
-      "count": 27
+      "count": 25
     },
     {
       "bucket": "90-100",
@@ -522,38 +522,13 @@ window.SHADOW_DATA = {
       "carrierCount": 9
     }
   ],
-  "incidents": [
-    {
-      "id": "INC-73-1",
-      "day": 73,
-      "kind": "anomaly",
-      "severity": "low",
-      "carrierIds": [
-        "CAR-0061"
-      ],
-      "laneId": "LN-022",
-      "groundTruthFraud": false,
-      "causalTrace": [
-        "Carrier CAR-0061 legitimacy 96.5 is well above the corruption threshold.",
-        "A one-off operational anomaly on lane LN-022 tripped a detection rule with no corroborating signal."
-      ],
-      "groundTruthLabel": "benign"
-    }
-  ],
-  "verdicts": [
-    {
-      "eventId": "INC-73-1",
-      "decision": "clear",
-      "confidence": 0.94,
-      "reasoning": "CAR-0061 shows an average legitimacy signal of 96.5 on a low severity flag. Recommending clear.",
-      "outcome": "correct_clear"
-    }
-  ],
+  "incidents": [],
+  "verdicts": [],
   "reportText": [
-    "Day 73 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-03T02:37:13.360Z.",
+    "Day 74 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-04T04:31:29.777Z.",
     "120 carriers (115 active, 5 exited) across 24 lanes. Average legitimacy score 78.9.",
     "8 carrier(s) have drifted below the corruption threshold (35) and are now eligible to offend.",
-    "1 new flagged event(s) today: 0 fraud pattern(s), 1 benign anomaly/anomalies.",
+    "No flagged events today. Expected in the sim's early days, before enough carriers drift corrupt.",
     "Across 33 reviewed event(s) since genesis, the AI council's cumulative win rate is 97%.",
     "No collusion relationships have formed between carriers yet."
   ]
