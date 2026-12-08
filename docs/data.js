@@ -1,13 +1,13 @@
 window.SHADOW_DATA = {
-  "day": 77,
-  "generatedAt": "2026-12-07T13:47:42.771Z",
+  "day": 78,
+  "generatedAt": "2026-12-08T14:38:58.556Z",
   "seed": "shadow-network-genesis",
   "stats": {
     "totalCarriers": 120,
     "activeCarriers": 114,
     "exitedCarriers": 6,
-    "avgLegitimacy": 78.9,
-    "corruptCount": 8,
+    "avgLegitimacy": 78.8,
+    "corruptCount": 9,
     "corruptionThreshold": 35,
     "totalLanes": 24,
     "totalRelationships": 0,
@@ -49,11 +49,11 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "80-89",
-      "count": 27
+      "count": 26
     },
     {
       "bucket": "90-100",
-      "count": 47
+      "count": 48
     }
   ],
   "leaderboardTrend": [
@@ -532,38 +532,13 @@ window.SHADOW_DATA = {
       "carrierCount": 9
     }
   ],
-  "incidents": [
-    {
-      "id": "INC-77-1",
-      "day": 77,
-      "kind": "anomaly",
-      "severity": "low",
-      "carrierIds": [
-        "CAR-0053"
-      ],
-      "laneId": "LN-015",
-      "groundTruthFraud": false,
-      "causalTrace": [
-        "Carrier CAR-0053 legitimacy 88.8 is well above the corruption threshold.",
-        "A one-off operational anomaly on lane LN-015 tripped a detection rule with no corroborating signal."
-      ],
-      "groundTruthLabel": "benign"
-    }
-  ],
-  "verdicts": [
-    {
-      "eventId": "INC-77-1",
-      "decision": "clear",
-      "confidence": 0.91,
-      "reasoning": "CAR-0053 shows an average legitimacy signal of 88.8 on a low severity flag. Recommending clear.",
-      "outcome": "correct_clear"
-    }
-  ],
+  "incidents": [],
+  "verdicts": [],
   "reportText": [
-    "Day 77 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-07T13:47:42.771Z.",
-    "120 carriers (114 active, 6 exited) across 24 lanes. Average legitimacy score 78.9.",
-    "8 carrier(s) have drifted below the corruption threshold (35) and are now eligible to offend.",
-    "1 new flagged event(s) today: 0 fraud pattern(s), 1 benign anomaly/anomalies.",
+    "Day 78 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-08T14:38:58.556Z.",
+    "120 carriers (114 active, 6 exited) across 24 lanes. Average legitimacy score 78.8.",
+    "9 carrier(s) have drifted below the corruption threshold (35) and are now eligible to offend.",
+    "No flagged events today. Expected in the sim's early days, before enough carriers drift corrupt.",
     "Across 34 reviewed event(s) since genesis, the AI council's cumulative win rate is 97.1%.",
     "No collusion relationships have formed between carriers yet."
   ]
