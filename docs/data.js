@@ -1,12 +1,12 @@
 window.SHADOW_DATA = {
-  "day": 80,
-  "generatedAt": "2026-12-10T18:32:00.011Z",
+  "day": 81,
+  "generatedAt": "2026-12-11T19:48:53.411Z",
   "seed": "shadow-network-genesis",
   "stats": {
     "totalCarriers": 120,
     "activeCarriers": 114,
     "exitedCarriers": 6,
-    "avgLegitimacy": 78.8,
+    "avgLegitimacy": 78.7,
     "corruptCount": 10,
     "corruptionThreshold": 35,
     "totalLanes": 24,
@@ -41,11 +41,11 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "60-69",
-      "count": 9
+      "count": 10
     },
     {
       "bucket": "70-79",
-      "count": 23
+      "count": 22
     },
     {
       "bucket": "80-89",
@@ -552,38 +552,13 @@ window.SHADOW_DATA = {
       "carrierCount": 9
     }
   ],
-  "incidents": [
-    {
-      "id": "INC-80-1",
-      "day": 80,
-      "kind": "anomaly",
-      "severity": "low",
-      "carrierIds": [
-        "CAR-0073"
-      ],
-      "laneId": "LN-023",
-      "groundTruthFraud": false,
-      "causalTrace": [
-        "Carrier CAR-0073 legitimacy 100.0 is well above the corruption threshold.",
-        "A one-off operational anomaly on lane LN-023 tripped a detection rule with no corroborating signal."
-      ],
-      "groundTruthLabel": "benign"
-    }
-  ],
-  "verdicts": [
-    {
-      "eventId": "INC-80-1",
-      "decision": "clear",
-      "confidence": 0.95,
-      "reasoning": "CAR-0073 shows an average legitimacy signal of 100.0 on a low severity flag. Recommending clear.",
-      "outcome": "correct_clear"
-    }
-  ],
+  "incidents": [],
+  "verdicts": [],
   "reportText": [
-    "Day 80 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-10T18:32:00.011Z.",
-    "120 carriers (114 active, 6 exited) across 24 lanes. Average legitimacy score 78.8.",
+    "Day 81 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-11T19:48:53.411Z.",
+    "120 carriers (114 active, 6 exited) across 24 lanes. Average legitimacy score 78.7.",
     "10 carrier(s) have drifted below the corruption threshold (35) and are now eligible to offend.",
-    "1 new flagged event(s) today: 0 fraud pattern(s), 1 benign anomaly/anomalies.",
+    "No flagged events today. Expected in the sim's early days, before enough carriers drift corrupt.",
     "Across 36 reviewed event(s) since genesis, the AI council's cumulative win rate is 97.2%.",
     "No collusion relationships have formed between carriers yet."
   ]
