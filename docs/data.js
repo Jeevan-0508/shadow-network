@@ -1,6 +1,6 @@
 window.SHADOW_DATA = {
-  "day": 87,
-  "generatedAt": "2026-12-17T10:03:06.475Z",
+  "day": 88,
+  "generatedAt": "2026-12-18T09:49:41.715Z",
   "seed": "shadow-network-genesis",
   "stats": {
     "totalCarriers": 120,
@@ -21,11 +21,11 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "10-19",
-      "count": 1
+      "count": 2
     },
     {
       "bucket": "20-29",
-      "count": 3
+      "count": 2
     },
     {
       "bucket": "30-39",
@@ -45,11 +45,11 @@ window.SHADOW_DATA = {
     },
     {
       "bucket": "70-79",
-      "count": 21
+      "count": 22
     },
     {
       "bucket": "80-89",
-      "count": 28
+      "count": 27
     },
     {
       "bucket": "90-100",
@@ -595,7 +595,7 @@ window.SHADOW_DATA = {
   "incidents": [],
   "verdicts": [],
   "reportText": [
-    "Day 87 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-17T10:03:06.475Z.",
+    "Day 88 of the simulation (seed \"shadow-network-genesis\"), generated 2026-12-18T09:49:41.715Z.",
     "120 carriers (114 active, 6 exited) across 24 lanes. Average legitimacy score 78.5.",
     "13 carrier(s) have drifted below the corruption threshold (35) and are now eligible to offend.",
     "No flagged events today. Expected in the sim's early days, before enough carriers drift corrupt.",
